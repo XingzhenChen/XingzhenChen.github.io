@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xingzhen Chen, Ph.D. student at Brown University. Research on heterogeneous computing, FPGA and NPU acceleration, and real-time systems.">
+  <meta name="author" content="Xingzhen Chen">
+  <title>Xingzhen Chen’s Homepage</title>
+  <link rel="icon" href="assets/cap.svg">
+  <link rel="preload" href="assets/montserrat.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/roboto.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="publications.js"></script>
+  <script defer src="profile.js"></script>
+  <script defer src="assets/icons.js"></script>
+  <script defer src="main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <header>
+    <div class="topbar">
+      <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav" data-icon="bars"></button>
+      <a id="brand" href="#about"></a>
+      <nav id="nav" aria-label="Main"></nav>
+      <div class="tools">
+        <button aria-label="Search" title="Search (/)" id="search" data-icon="magnifying-glass"></button>
+        <button aria-label="Display preferences" title="Display preferences" id="display" aria-expanded="false" aria-controls="themes" data-icon="moon"></button>
+        <div id="themes" hidden>
+          <button data-theme="light"><span data-icon="sun"></span>Light</button>
+          <button data-theme="dark"><span data-icon="moon"></span>Dark</button>
+          <button data-theme="auto"><span data-icon="circle-half-stroke"></span>Automatic</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <noscript>Please enable JavaScript to view this homepage.</noscript>
+    <section id="about" class="wrap columns" aria-labelledby="bio">
+      <div id="profile"></div>
+      <div>
+        <h1 id="bio">Biography</h1>
+        <div id="biography"></div>
+        <div class="details"></div>
+      </div>
+    </section>
+    <section id="publications" aria-label="Publications"></section>
+    <section id="projects" class="band" aria-label="Projects"></section>
+    <section id="experience" aria-label="Teaching"></section>
+    <section id="service" class="band" aria-label="Service"></section>
+  </main>
+  <footer></footer>
+  <dialog id="popup" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <h2 id="dialog-title"></h2>
+      <button aria-label="Close" data-icon="xmark" id="close"></button>
+    </div>
+    <div id="content"></div>
+  </dialog>
+</body>
+</html>

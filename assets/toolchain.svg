@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 100" width="162" height="100" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="162" height="100" fill="#fff"/>
+  <path d="M6 23H26L36 33V65H6Z" fill="#ecf6ff" stroke="#1565c0" stroke-width="1.8"/>
+  <path d="M26 23V33H36" fill="#c4e2ff" stroke="#1565c0" stroke-width="1.8"/>
+  <g stroke-width="2.6">
+    <path d="M12 39h10M17 45h12M12 57h10" stroke="#1565c0"/>
+    <path d="M17 51h9" stroke="#09988d"/>
+  </g>
+  <path d="M40 43h10v-3l7 4-7 4v-3H40ZM98 43h7v-3l7 4-7 4v-3h-7Z" fill="#1565c0"/>
+  <g stroke="#09988d" stroke-width="1.8">
+    <rect x="60" y="24" width="34" height="40" rx="5" fill="#e2f8f5"/>
+    <path d="M67 34h20M67 44h20M67 54h20"/>
+    <g fill="#09988d">
+      <circle cx="73" cy="34" r="2.6"/>
+      <circle cx="82" cy="44" r="2.6"/>
+      <circle cx="75" cy="54" r="2.6"/>
+    </g>
+  </g>
+  <rect x="115" y="24" width="41" height="40" rx="5" fill="#ecf6ff" stroke="#afcfee" stroke-width="1.5"/>
+  <g fill="#1565c0">
+    <g id="array-row">
+      <rect x="120.5" y="29" width="8" height="8" rx="1.5"/>
+      <rect x="131.5" y="29" width="8" height="8" rx="1.5"/>
+      <rect x="142.5" y="29" width="8" height="8" rx="1.5"/>
+    </g>
+    <use href="#array-row" y="11" fill="#5b9de0"/>
+    <use href="#array-row" y="22"/>
+  </g>
+  <path d="M135.5 69v7q0 6-6 6H83q-6 0-6-6v-3" stroke="#e88c30" stroke-width="2.2" fill="none"/>
+  <path d="M72.5 75l4.5-8 4.5 8Z" fill="#e88c30"/>
+</svg>

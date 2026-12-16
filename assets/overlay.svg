@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 162 100" width="162" height="100" stroke-linejoin="round" stroke-linecap="round">
+  <rect width="162" height="100" fill="#fff"/>
+  <defs>
+    <rect id="cell" width="12" height="12" x="-6" y="-6" rx="2.5"/>
+    <g id="row">
+      <use href="#cell" x="15"/>
+      <use href="#cell" x="35"/>
+      <use href="#cell" x="55"/>
+    </g>
+    <g id="grid">
+      <rect x="4" y="19" width="62" height="62" rx="7" fill="#f3f9ff" stroke="#afcfee" stroke-width="1.5"/>
+      <path d="M15 30h40M15 50h40M15 70h40M15 30v40M35 30v40M55 30v40" stroke="#afcfee" stroke-width="1.8"/>
+      <g fill="#b7d6f7">
+        <use href="#row" y="30"/>
+        <use href="#row" y="50"/>
+        <use href="#row" y="70"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#grid"/>
+  <use href="#grid" x="92"/>
+  <g fill="none" stroke="#1565c0" stroke-width="3.4">
+    <path d="M15 70V30h40v40"/>
+    <path d="M107 70h20V30h20v40"/>
+  </g>
+  <g fill="#1565c0">
+    <use href="#row" y="30"/>
+    <use href="#cell" x="15" y="50"/>
+    <use href="#cell" x="55" y="50"/>
+    <use href="#cell" x="127" y="70"/>
+    <use href="#cell" x="127" y="50"/>
+    <use href="#cell" x="127" y="30"/>
+    <use href="#cell" x="147" y="30"/>
+    <use href="#cell" x="147" y="50"/>
+  </g>
+  <g fill="#09988d">
+    <use href="#cell" x="15" y="70"/>
+    <use href="#cell" x="107" y="70"/>
+  </g>
+  <g fill="#e88c30">
+    <use href="#cell" x="55" y="70"/>
+    <use href="#cell" x="147" y="70"/>
+  </g>
+  <path fill="#1565c0" d="M71 43h12v-3l8 4.5-8 4.5v-3H71ZM91 57H79v3l-8-4.5 8-4.5v3h12Z"/>
+</svg>

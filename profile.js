@@ -1,0 +1,94 @@
+// 修改此处的个人信息即可更新页面。论文保存在 publications.js。
+// 简介等段落支持 **加粗** 和 [文字](链接)。校名和邮箱会自动生成链接。
+const profile = {
+  name: "Xingzhen Chen",
+  avatar: "xingzhen-chen.jpg",
+  role: "Ph.D. Student",
+  department: "Electrical and Computer Engineering",
+  university: "Brown University",
+  universityUrl: "https://engineering.brown.edu/",
+  email: "xingzhen_chen@brown.edu",
+  scholar: "https://scholar.google.com/citations?user=Bv-mTN0AAAAJ&hl=en",
+  github: "https://github.com/XingzhenChen",
+  linkedin: "https://www.linkedin.com/in/chenxingzhen/",
+  cv: "Xingzhen-Chen-CV.pdf",
+
+  biography: [
+    "I am a Ph.D. student in Electrical and Computer Engineering at {university}. I work with [Prof. Peipei Zhou](https://peipeizhou-eecs.github.io/) in the [Customized Computer Architecture Research Lab](https://peipeizhou-eecs.github.io/people/).",
+    "My research focuses on **high-performance computing** and **hardware/software co-design**. I’m particularly interested in hardware acceleration for real-time systems and in using AI agents to support hardware design."
+  ],
+  interests: [
+    "High-performance computing",
+    "FPGA and NPU acceleration",
+    "AI agents for hardware design",
+    "Real-time systems"
+  ],
+  education: [
+    { degree: "Ph.D. in ECE, 2024–present", school: "Brown University" },
+    { degree: "Doctoral studies in ECE, 2023–2024", school: "University of Pittsburgh" },
+    { degree: "B.S. in Electrical and Electronic Engineering, 2022", school: "Huazhong University of Science and Technology" }
+  ],
+  publications,
+  skills: [
+    "FPGA high-level synthesis (HLS)",
+    "AMD AI Engine programming",
+    "GPU programming with CUDA",
+    "C, C++, and Python"
+  ],
+  projects: [
+    {
+      id: "fusion",
+      name: "Kernel Fusion and On-Chip Forwarding",
+      period: "2026–present",
+      summary: "I developed a multi-level roofline model for FPGAs and NPUs to predict when passing intermediate results directly between kernels is faster than writing them back to memory.",
+      image: "assets/fusion.svg"
+    },
+    {
+      id: "ai-engine",
+      name: "AI Agents for AMD AI Engine Design",
+      period: "2026–present",
+      summary: "I built a dataset and an agent-based toolchain that uses language models to compile, optimize, and combine AI Engine kernels. It connects high-level synthesis with AI Engine programming on adaptive computing platforms.",
+      image: "assets/toolchain.svg"
+    },
+    {
+      id: "overlays",
+      name: "Reconfigurable Overlays for DNN Acceleration",
+      period: "2024–2026",
+      summary: "I designed an architecture that can reorganize its compute units at runtime. A dataflow instruction set controls how each neural network layer moves data, performs computations, and synchronizes tasks.",
+      image: "assets/overlay.svg",
+      links: { "FILCO": "#filco", "DORA": "#dora", "Overlay study": "#overlay" }
+    },
+    {
+      id: "real-time",
+      name: "Real-Time DNN Accelerators",
+      period: "2023–2024",
+      summary: "I co-designed FPGA and ACAP accelerators that can pause a running task for a more urgent one. We combined the hardware design with scheduling analysis to check whether inference tasks could meet their deadlines.",
+      image: "assets/realtime.svg",
+      links: { "ART": "#art", "DERCA": "#derca", "PHAROS": "#pharos" }
+    }
+  ],
+  experience: [
+    {
+      title: "Teaching Assistant",
+      organization: "Brown University",
+      period: "2025", location: "Providence, RI",
+      description: "ENGN 2911X · Reconfigurable Computing"
+    },
+    {
+      title: "Teaching Assistant",
+      organization: "University of Pittsburgh",
+      period: "2024", location: "Pittsburgh, PA",
+      description: "ECE 0201 · Digital Circuits and Systems"
+    },
+    {
+      title: "Teaching Assistant",
+      organization: "University of Pittsburgh",
+      period: "2023", location: "Pittsburgh, PA",
+      description: "ECE 0401 · Analytical Methods"
+    }
+  ],
+  service: [
+    { title: "Journal reviewer", text: "TCAD, TC, TPDS, CSUR, TECS, CAL" },
+    { title: "Conference reviewer", text: "DAC, ICCAD, DATE, FPGA, FCCM, SC, MLSys, DATA, EMSOFT" }
+  ]
+};
