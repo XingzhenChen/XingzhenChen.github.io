@@ -40,21 +40,21 @@ const profile = {
       id: "fusion",
       name: "Kernel Fusion and On-Chip Forwarding",
       period: "2026–present",
-      summary: "I developed a multi-level roofline model for FPGAs and NPUs to predict when passing intermediate results directly between kernels is faster than writing them back to memory.",
+      summary: "We developed a multi-level roofline model for FPGAs and NPUs to predict when passing intermediate results directly between kernels is faster than writing them back to memory.",
       image: "assets/fusion.svg"
     },
     {
       id: "ai-engine",
       name: "AI Agents for AMD AI Engine Design",
       period: "2026–present",
-      summary: "I built a dataset and an agent-based toolchain that uses language models to compile, optimize, and combine AI Engine kernels. It connects high-level synthesis with AI Engine programming on adaptive computing platforms.",
+      summary: "We built a dataset and an agent-based toolchain that uses language models to compile, optimize, and combine AI Engine kernels. It connects high-level synthesis with AI Engine programming on adaptive computing platforms.",
       image: "assets/toolchain.svg"
     },
     {
       id: "overlays",
       name: "Reconfigurable Overlays for DNN Acceleration",
       period: "2024–2026",
-      summary: "I designed an architecture that can reorganize its compute units at runtime. A dataflow instruction set controls how each neural network layer moves data, performs computations, and synchronizes tasks.",
+      summary: "We designed an architecture that can reorganize its compute units at runtime. A dataflow instruction set controls how each neural network layer moves data, performs computations, and synchronizes tasks.",
       image: "assets/overlay.svg",
       links: { "FILCO": "#filco", "DORA": "#dora", "Overlay study": "#overlay" }
     },
@@ -62,7 +62,7 @@ const profile = {
       id: "real-time",
       name: "Real-Time DNN Accelerators",
       period: "2023–2024",
-      summary: "I co-designed FPGA and ACAP accelerators that can pause a running task for a more urgent one. We combined the hardware design with scheduling analysis to check whether inference tasks could meet their deadlines.",
+      summary: "We co-designed FPGA and ACAP accelerators that can pause a running task for a more urgent one. We combined the hardware design with scheduling analysis to check whether inference tasks could meet their deadlines.",
       image: "assets/realtime.svg",
       links: { "ART": "#art", "DERCA": "#derca", "PHAROS": "#pharos" }
     }
