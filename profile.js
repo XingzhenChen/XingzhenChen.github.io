@@ -15,7 +15,8 @@ const profile = {
 
   biography: [
     "I am a Ph.D. student in Electrical and Computer Engineering at {university}. I work with [Prof. Peipei Zhou](https://peipeizhou-eecs.github.io/) in the [Customized Computer Architecture Research Lab](https://peipeizhou-eecs.github.io/people/).",
-    "My research focuses on **high-performance computing** and **hardware/software co-design**. I’m particularly interested in hardware acceleration for real-time systems and in using AI agents to support hardware design."
+    "My research focuses on **high-performance computing** and **hardware/software co-design**. I’m particularly interested in hardware acceleration for real-time systems and in using AI agents to support hardware design.",
+    "I’m seeking a **summer internship** from May through August 2027."
   ],
   interests: [
     "High-performance computing",
@@ -24,7 +25,7 @@ const profile = {
     "Real-time systems"
   ],
   education: [
-    { degree: "Ph.D. in ECE, 2024–present", school: "Brown University" },
+    { degree: "Ph.D. in ECE, Sep 2024–May 2028 (expected)", school: "Brown University" },
     { degree: "Doctoral studies in ECE, 2023–2024", school: "University of Pittsburgh" },
     { degree: "B.S. in Electrical and Electronic Engineering, 2022", school: "Huazhong University of Science and Technology" }
   ],
