@@ -14,8 +14,9 @@ const profile = {
   cv: "Xingzhen-Chen-CV.pdf",
 
   biography: [
-    "I am a Ph.D. student in Electrical and Computer Engineering at {university}. I work with [Prof. Peipei Zhou](https://peipeizhou-eecs.github.io/) in the [Customized Computer Architecture Research Lab](https://peipeizhou-eecs.github.io/people/).",
-    "My research focuses on **high-performance computing** and **hardware/software co-design**. I’m particularly interested in hardware acceleration for real-time systems and in using AI agents to support hardware design.",
+    "I am a Ph.D. student in Electrical and Computer Engineering at {university}, where I work with [Prof. Peipei Zhou](https://peipeizhou-eecs.github.io/) in the [Customized Computer Architecture Research Lab](https://peipeizhou-eecs.github.io/people/). I earned my B.S. in Electrical and Electronic Engineering from Huazhong University of Science and Technology (HUST) in 2022.",
+    "My research focuses on **AI accelerators** and **high-performance computing (HPC)**. I study **hardware/software co-design** on heterogeneous platforms, with an emphasis on FPGAs and NPUs.",
+    "One question that guides my work is how to adapt accelerators to different neural networks while meeting real-time deadlines. I explore how hardware architectures and scheduling algorithms can work together to reduce data movement and inference latency. I also develop AI agents that help engineers generate and optimize code for accelerators.",
     "I’m seeking a **summer internship** from May through August 2027."
   ],
   interests: [
