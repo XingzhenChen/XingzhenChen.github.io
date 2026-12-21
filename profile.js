@@ -17,6 +17,7 @@ const profile = {
     "I am a Ph.D. student in Electrical and Computer Engineering at {university}, where I work with [Prof. Peipei Zhou](https://peipeizhou-eecs.github.io/) in the [Customized Computer Architecture Research Lab](https://peipeizhou-eecs.github.io/people/). I earned my B.S. in Electrical and Electronic Engineering from Huazhong University of Science and Technology (HUST) in 2022.",
     "My research focuses on **AI accelerators** and **high-performance computing (HPC)**. I study **hardware/software co-design** on heterogeneous platforms, with an emphasis on FPGAs and NPUs.",
     "One question that guides my work is how to adapt accelerators to different neural networks while meeting real-time constraints. I explore how hardware architectures and scheduling algorithms can work together to reduce data movement and inference latency. I also develop AI agents that help engineers generate and optimize code for accelerators.",
+    "You can find more details in [my résumé (PDF)](Xingzhen-Chen-CV.pdf).",
     "I’m seeking a **summer internship** from May through August 2027."
   ],
   interests: [
